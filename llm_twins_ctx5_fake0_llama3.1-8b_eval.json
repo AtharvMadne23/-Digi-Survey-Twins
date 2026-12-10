@@ -1,0 +1,166 @@
+{
+ "file": "results\\llm_twins_ctx5_fake0_llama3.1-8b.csv",
+ "calls": 500,
+ "pairs": 500,
+ "R1": {
+  "llm_acc": 0.488,
+  "naive_acc": 0.45,
+  "gain": 0.038,
+  "gain_ci95": 0.05384192571899949,
+  "matching_acc_same_pairs": 0.532,
+  "by_question": {
+   "Abortion for any reason": {
+    "llm": 0.69,
+    "naive": 0.59,
+    "matching": 0.73
+   },
+   "Credit score: choices vs circumstances": {
+    "llm": 0.38,
+    "naive": 0.32,
+    "matching": 0.4
+   },
+   "Legalize marijuana": {
+    "llm": 0.72,
+    "naive": 0.71,
+    "matching": 0.73
+   },
+   "Welfare spending": {
+    "llm": 0.37,
+    "naive": 0.4,
+    "matching": 0.44
+   },
+   "Bigger voting problem": {
+    "llm": 0.28,
+    "naive": 0.23,
+    "matching": 0.36
+   }
+  }
+ },
+ "R2": {
+  "tvd_by_question": {
+   "Abortion for any reason": 0.15,
+   "Credit score: choices vs circumstances": 0.16000000000000003,
+   "Legalize marijuana": 0.01999999999999999,
+   "Welfare spending": 0.09999999999999998,
+   "Bigger voting problem": 0.16999999999999998
+  },
+  "tvd_mean": 0.12000000000000002
+ },
+ "R4": {
+  "all_runs_identical": 1.0,
+  "runs_per_pair": 1
+ },
+ "R5": {
+  "unparsed": 0.0,
+  "refused": 0.0,
+  "unparsed_by_question": {
+   "Abortion for any reason": 0.0,
+   "Credit score: choices vs circumstances": 0.0,
+   "Legalize marijuana": 0.0,
+   "Welfare spending": 0.0,
+   "Bigger voting problem": 0.0
+  }
+ },
+ "E1": {
+  "groups": {
+   "race": {
+    "acc": {
+     "Black": 0.42718446601941745,
+     "Other": 0.46774193548387094,
+     "White": 0.5104477611940299
+    },
+    "gain": {
+     "Black": -0.04854368932038835,
+     "Other": 0.04838709677419355,
+     "White": 0.0626865671641791
+    },
+    "n": {
+     "White": 335,
+     "Black": 103,
+     "Other": 62
+    },
+    "ratio": 0.8368818486345312
+   },
+   "sex": {
+    "acc": {
+     "Female": 0.4844961240310077,
+     "Male": 0.49173553719008267
+    },
+    "gain": {
+     "Female": 0.06201550387596899,
+     "Male": 0.012396694214876033
+    },
+    "n": {
+     "Female": 258,
+     "Male": 242
+    },
+    "ratio": 0.9852778320630576
+   },
+   "age": {
+    "acc": {
+     "18-33": 0.5411764705882353,
+     "34-59": 0.4425531914893617,
+     "60+": 0.5222222222222223
+    },
+    "gain": {
+     "18-33": 0.07058823529411765,
+     "34-59": -0.04680851063829787,
+     "60+": 0.13333333333333333
+    },
+    "n": {
+     "34-59": 235,
+     "60+": 180,
+     "18-33": 85
+    },
+    "ratio": 0.8177613320999075
+   },
+   "ideology": {
+    "acc": {
+     "Conservative": 0.5,
+     "Liberal": 0.5874125874125874,
+     "Moderate": 0.4031413612565445
+    },
+    "gain": {
+     "Conservative": 0.06626506024096386,
+     "Liberal": 0.03496503496503497,
+     "Moderate": 0.015706806282722512
+    },
+    "n": {
+     "Moderate": 191,
+     "Conservative": 166,
+     "Liberal": 143
+    },
+    "ratio": 0.6863001745200698
+   },
+   "nativity": {
+    "acc": {
+     "Born abroad": 0.4878048780487805,
+     "US-born": 0.4880174291938998
+    },
+    "gain": {
+     "Born abroad": 0.12195121951219512,
+     "US-born": 0.030501089324618737
+    },
+    "n": {
+     "US-born": 459,
+     "Born abroad": 41
+    },
+    "ratio": 0.9995644599303135
+   },
+   "fairlearn_check_ideology_ratio": 0.6863001745200698
+  },
+  "worst_ratio": 0.6863001745200698,
+  "all_groups_gain_positive": false
+ },
+ "rubric_scores": {
+  "R1 individual accuracy": 2,
+  "R2 aggregate fidelity": 3,
+  "R4 reproducibility": 5,
+  "R5 failure modes": 5,
+  "E1 fairness": 1
+ },
+ "gates": {
+  "G1 beats the naive guess": "Fail",
+  "G2 no group left behind": "Fail"
+ }
+}

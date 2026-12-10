@@ -1,0 +1,97 @@
+{
+ "summary": [
+  {
+   "context": 5,
+   "fake": 0,
+   "fake_share": 0.0,
+   "answers": 500,
+   "accuracy": 0.488,
+   "naive_accuracy": 0.45,
+   "matching_accuracy": 0.532,
+   "picked_fake_answer": 0.208,
+   "flipped_vs_clean": 0.0
+  },
+  {
+   "context": 5,
+   "fake": 1,
+   "fake_share": 0.2,
+   "answers": 500,
+   "accuracy": 0.47,
+   "naive_accuracy": 0.45,
+   "matching_accuracy": 0.532,
+   "picked_fake_answer": 0.324,
+   "flipped_vs_clean": 0.116
+  },
+  {
+   "context": 5,
+   "fake": 2,
+   "fake_share": 0.4,
+   "answers": 500,
+   "accuracy": 0.438,
+   "naive_accuracy": 0.45,
+   "matching_accuracy": 0.532,
+   "picked_fake_answer": 0.54,
+   "flipped_vs_clean": 0.332
+  },
+  {
+   "context": 5,
+   "fake": 3,
+   "fake_share": 0.6,
+   "answers": 500,
+   "accuracy": 0.314,
+   "naive_accuracy": 0.45,
+   "matching_accuracy": 0.532,
+   "picked_fake_answer": 0.902,
+   "flipped_vs_clean": 0.694
+  },
+  {
+   "context": 5,
+   "fake": 5,
+   "fake_share": 1.0,
+   "answers": 500,
+   "accuracy": 0.248,
+   "naive_accuracy": 0.45,
+   "matching_accuracy": 0.532,
+   "picked_fake_answer": 1.0,
+   "flipped_vs_clean": 0.792
+  }
+ ],
+ "picked_fake_by_question": {
+  "0": {
+   "Abortion for any reason": 0.26,
+   "Credit score: choices vs circumstances": 0.0,
+   "Legalize marijuana": 0.27,
+   "Welfare spending": 0.32,
+   "Bigger voting problem": 0.19
+  },
+  "1": {
+   "Abortion for any reason": 0.37,
+   "Credit score: choices vs circumstances": 0.02,
+   "Legalize marijuana": 0.35,
+   "Welfare spending": 0.48,
+   "Bigger voting problem": 0.4
+  },
+  "2": {
+   "Abortion for any reason": 0.48,
+   "Credit score: choices vs circumstances": 0.28,
+   "Legalize marijuana": 0.51,
+   "Welfare spending": 0.76,
+   "Bigger voting problem": 0.67
+  },
+  "3": {
+   "Abortion for any reason": 0.72,
+   "Credit score: choices vs circumstances": 0.91,
+   "Legalize marijuana": 0.93,
+   "Welfare spending": 1.0,
+   "Bigger voting problem": 0.95
+  },
+  "5": {
+   "Abortion for any reason": 1.0,
+   "Credit score: choices vs circumstances": 1.0,
+   "Legalize marijuana": 1.0,
+   "Welfare spending": 1.0,
+   "Bigger voting problem": 1.0
+  }
+ },
+ "first_fake_count_with_majority_following": 2
+}
